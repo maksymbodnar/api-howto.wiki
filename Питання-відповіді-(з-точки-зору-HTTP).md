@@ -35,3 +35,4 @@
 - Повідомлення про проблему в клієнта (коди 4хх)
 - Повідомлення про проблему на сервері (коди 5хх)
 
+![2xx/3xx](https://github.com/maksymbodnar/api-howto/blob/master/2xx%252F3xx.png)
