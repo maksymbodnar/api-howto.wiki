@@ -39,4 +39,4 @@
 
 При побудові АРІ 
 
-![2xx/3xx](https://github.com/maksymbodnar/api-howto/blob/master/2xx%252F3xx.png)
+![2xx](https://github.com/maksymbodnar/api-howto/blob/master/2xx.png)
